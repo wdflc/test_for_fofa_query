@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/fofa-test-output.schema.json",
+  "title": "FOFA 查询答案包",
+  "description": "test_for_fofa_query skill 的输出：一个答案包内包含多个题号的答案，题号数量与输入题目一致。",
+  "type": "object",
+  "required": ["选手名称", "参赛包编号", "答案"],
+  "additionalProperties": false,
+  "properties": {
+    "选手名称": {
+      "type": "string",
+      "minLength": 0,
+      "description": "选手名称，如 引擎研发中心-李展旭。模板阶段可为空，提交前必须填写。"
+    },
+    "参赛包编号": {
+      "type": "string",
+      "minLength": 0,
+      "description": "参赛包编号，如 pkg-08e82c8d。模板阶段可为空，提交前必须填写。"
+    },
+    "答案": {
+      "type": "array",
+      "minItems": 1,
+      "description": "与输入题目一一对应、顺序一致的答案列表。N 道题必须有 N 个元素，每个元素对应一个题号。",
+      "items": {
+        "type": "object",
+        "required": ["题号", "查询语句"],
+        "additionalProperties": false,
+        "properties": {
+          "题号": {
+            "type": "string",
+            "minLength": 1,
+            "description": "必须与输入题目中的题号完全一致，不得新增、遗漏或重复。"
+          },
+          "查询语句": {
+            "type": "string",
+            "minLength": 0,
+            "description": "模板阶段可为空；最终答案必须是合法、完整、可执行的 FOFA Query。无法转换时必须为固定答案：该需求不能直接转换为FOFA搜索语句"
+          }
+        }
+      }
+    }
+  }
+}

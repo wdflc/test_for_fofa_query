@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/fofa-test-input.schema.json",
+  "title": "FOFA 查询题目集",
+  "description": "test_for_fofa_query skill 的输入：自然语言资产搜索题目数组。",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["题号", "自然语言输入"],
+    "additionalProperties": true,
+    "properties": {
+      "题号": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$",
+        "description": "题目唯一编号，如 M001-S011。"
+      },
+      "自然语言输入": {
+        "type": "string",
+        "minLength": 1,
+        "description": "自然语言描述的资产搜索需求。"
+      }
+    }
+  }
+}
