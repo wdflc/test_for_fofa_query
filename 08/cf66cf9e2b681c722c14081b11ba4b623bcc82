@@ -1,0 +1,38 @@
+answer/answer.json
+  h_1f5b00c0495643 1-14
+answer/questions.json
+  h_1f5b00c0495643 1-10
+skill/test_for_fofa_query/SKILL.md
+  h_1f5b00c0495643 1-136
+skill/test_for_fofa_query/assets/answer-template.json
+  h_1f5b00c0495643 1-16
+skill/test_for_fofa_query/assets/input.schema.json
+  h_1f5b00c0495643 1-26
+skill/test_for_fofa_query/assets/output.schema.json
+  h_1f5b00c0495643 1-43
+skill/test_for_fofa_query/assets/sample-answer.json
+  h_1f5b00c0495643 1-14
+skill/test_for_fofa_query/assets/sample-questions.json
+  h_1f5b00c0495643 1-10
+skill/test_for_fofa_query/references/conversion-rules.md
+  h_1f5b00c0495643 1-89
+skill/test_for_fofa_query/references/examples.md
+  h_1f5b00c0495643 1-50
+skill/test_for_fofa_query/references/fofa-syntax.md
+  h_1f5b00c0495643 1-78
+skill/test_for_fofa_query/scripts/build_answer_sheet.py
+  h_1f5b00c0495643 1-64
+skill/test_for_fofa_query/scripts/validate_answers.py
+  h_1f5b00c0495643 1-269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "08cf66cf9e2b681c722c14081b11ba4b623bcc82",
+  "prompts": {},
+  "humans": {
+    "h_1f5b00c0495643": {
+      "author": "lzx <486877194@qq.com>"
+    }
+  }
+}
