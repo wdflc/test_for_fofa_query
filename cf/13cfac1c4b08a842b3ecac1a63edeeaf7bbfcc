@@ -1,0 +1,31 @@
+answer/questions.json
+  s_668003738290a3::t_b110359d83ecdf 1-51
+  s_668003738290a3::t_f9ca9d30bb8f09 52-54
+  s_668003738290a3::t_317a558387531b 55-102
+answer/answer.json
+  s_77fd3ad90db249::t_ffbcdd927533af 1-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf13cfac1c4b08a842b3ecac1a63edeeaf7bbfcc",
+  "prompts": {},
+  "sessions": {
+    "s_668003738290a3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9fe6122a-130f-494e-b7ca-b5baab9e8dc6",
+        "model": "workbuddy-ai/hy4flash-free"
+      },
+      "human_author": "lzx <486877194@qq.com>"
+    },
+    "s_77fd3ad90db249": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0f487d01-3dbb-4697-a8f9-22246bdc868f",
+        "model": "unknown"
+      },
+      "human_author": "lzx <486877194@qq.com>"
+    }
+  }
+}
